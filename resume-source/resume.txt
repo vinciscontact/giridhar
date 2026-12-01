@@ -1,0 +1,72 @@
+GIRIDHAR KANNABIRAN
+Head of IT, Security & Compliance
+Chennai, India · +91 97910 40122 · giridhar.mkb@gmail.com · linkedin.com/in/giridhar-kannabiran-203283b3
+
+SUMMARY
+IT and information security leader with 8+ years across SaaS and enterprise environments. Delivered ISO/IEC 27001:2022 certification in three months with zero critical findings, grew a global capability centre IT and security team from 5 to 50+, and owned a $10M+ annual IT budget. Hands-on with Okta, Jamf, Google Workspace, AWS, Azure and GCP; currently leads responsible AI and data governance work.
+
+KEY ACHIEVEMENTS
+• Delivered ISO/IEC 27001:2022 certification in 3 months with zero critical findings (Infrascale).
+• Grew the IT and security team from 5 to 50+ in 4 months (Infrascale).
+• Cut infrastructure costs by 25% on a $10M+ budget while lifting uptime to 99.9% (Infrascale).
+• Migrated 7,000+ MacBooks to Jamf MDM in 3 months with zero critical incidents (Freshworks).
+• Reduced the IT subscription budget by 80% through vendor consolidation (Chargebee).
+
+EXPERIENCE
+
+Head of Digital Innovation and Technology (Contract) | Madras Advisory, Chennai   May 2026 – Present
+• Established the responsible AI and data governance practice for secure, auditable client AI deployments.
+• Advise leadership and clients on implementing AI use cases with appropriate governance.
+
+Founder | Blackfyre.tech, Chennai   Aug 2024 – Present
+• Founded a compliance software product for AWS, Azure and GCP, with workflows for ISO 27001, SOC 2, GDPR, NIS2 and DORA.
+• Architected a self-hosted edition for banks and financial institutions.
+• Direct product architecture and the review of agentic AI development.
+
+Head of IT, Security & Compliance | Infrascale, Chennai   Mar 2024 – Jul 2024
+• Rebuilt the ISMS and delivered ISO/IEC 27001:2022 certification in three months with zero critical findings.
+• Led ISO 27001, SOC 2 and GDPR programmes for a global SaaS platform.
+• Grew the global capability centre IT and security team from 5 to 50+ in four months and built the hiring and onboarding process.
+• Owned a $10M+ annual IT budget; renegotiated vendor contracts and cloud spend, cutting infrastructure costs by 25% while lifting uptime to 99.9%.
+• Implemented a cybersecurity governance framework across geographies that reduced security incidents by 35%.
+
+ACS (Innova Solutions), Chennai
+Manager / Principal Engineer – Infrastructure & Security   Feb 2023 – Feb 2024
+• Introduced a vulnerability management framework for enterprise client programmes, reducing cyber threat exposure by 30%.
+• Built risk-based security models using zero trust principles.
+• Improved asset lifecycle and vendor management, saving 15% a year on technology contracts.
+Lead – Infrastructure & Security Platforms   Oct 2022 – Feb 2023
+• Established ISO 27001 and SOC 2-aligned security frameworks and passed compliance audits with zero critical findings.
+• Designed secure AWS, Azure and GCP infrastructure and remediated 95% of identified vulnerabilities within SLA.
+
+Senior IT Security Specialist | Chargebee, Chennai   Sep 2021 – Aug 2022
+• Operated Okta, Jamf, Google Workspace and SAP SuccessFactors, halving user provisioning time.
+• Wrote and enforced IT security policies supporting ISO 27001 and SOC 2 compliance.
+• Reduced the IT subscription budget by 80% through vendor consolidation, licence optimisation and SaaS rationalisation.
+
+Senior Manager – Technology Specialist | Zuora, Chennai   May 2021 – Sep 2021
+• Improved IT operational efficiency by 18% through infrastructure automation and consolidation.
+
+Senior Systems Engineer | Freshworks, Chennai   Dec 2019 – May 2021
+• Migrated 7,000+ MacBooks from FileWave to Jamf MDM in three months with zero critical incidents.
+• Delivered a single-touch remote macOS upgrade for 500+ employees, closing 200+ security vulnerabilities.
+• Managed hybrid cloud and on-premises security infrastructure for 1,000+ users at 99.9% uptime.
+
+Senior Engineer – Cloud & Infrastructure | Movate (CSS Corp), Bengaluru   Nov 2018 – Dec 2019
+• Implemented cloud security and compliance solutions for SaaS clients and assessed threats to reduce security risk.
+
+Data Technician – Alexa India Launch | Amazon Lab126, Chennai   Aug 2016 – Dec 2016
+• Coordinated voice-data operations across Chennai, Bengaluru and Pune for transcription, annotation and machine learning training pipelines.
+
+SKILLS
+Security & Compliance: ISO/IEC 27001, SOC 2, GDPR, NIS2, DORA, ISMS, compliance audits, vulnerability management, zero trust
+Cloud & Infrastructure: AWS, Azure, GCP, hybrid cloud, infrastructure automation
+Workplace IT: Okta, Google Workspace, Jamf MDM, macOS, SAP SuccessFactors, user provisioning
+Leadership & Operations: IT budget ownership, vendor and contract negotiation, SaaS licensing, team building and hiring, responsible AI, data governance
+
+EDUCATION
+B.Tech, Information Technology | Anna University, Chennai   2009 – 2013
+
+CERTIFICATIONS
+ISO/IEC 27001 Lead Auditor (ISMS)
+Jamf 100 – Apple Device Management

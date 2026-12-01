@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giridhar Kannabiran — Security & IT Leader</title>
+<meta name="description" content="Giridhar Kannabiran — Security & IT leader. ISO/IEC 27001 in three months with zero critical findings, teams scaled 5→50+, $10M+ budgets. Founder of Blackfyre.tech. Responsible-AI governance advisor, Chennai.">
+<meta property="og:title" content="Giridhar Kannabiran — Security & IT Leader">
+<meta property="og:description" content="I turn security chaos into certified calm.">
+<meta property="og:image" content="assets/giridhar.webp">
+<meta name="theme-color" content="#1f1c1f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/giridhar.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Giridhar Kannabiran","jobTitle":"Security & IT Leader","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},"email":"mailto:giridhar.mkb@gmail.com","sameAs":["https://www.linkedin.com/in/giridhar-kannabiran-203283b3"],"alumniOf":"Anna University","knowsAbout":["ISO/IEC 27001","SOC 2","GDPR","NIS2","DORA","Zero Trust","Okta","Jamf","Google Workspace","AWS","Azure","GCP","Responsible AI"]}
+</script>
+<style>
+:root{
+  --ink:#141214;
+  --char:#1f1c1f;
+  --smoke:#2c292c;
+  --bone:#efe8db;
+  --paper:#f6f1e7;
+  --seal:#e4462b;      /* wax-seal vermilion */
+  --seal-deep:#b8331c;
+  --patina:#93b8a6;    /* oxidised copper */
+  --brass:#c9a46a;
+  --mute:#8d867b;
+  --line:rgba(239,232,219,.14);
+  --line-dark:rgba(20,18,20,.14);
+  --f-display:"Bricolage Grotesque",system-ui,sans-serif;
+  --f-serif:"Instrument Serif",Georgia,serif;
+  --f-mono:"JetBrains Mono",ui-monospace,monospace;
+  --gut:clamp(16px,4vw,56px);
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{background:var(--char);color:var(--bone);font-family:var(--f-display);font-size:17px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--seal);color:var(--paper)}
+.mono{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.serif{font-family:var(--f-serif);font-weight:400;font-style:italic;letter-spacing:-.01em}
+.wrap{padding-inline:var(--gut);max-width:1440px;margin-inline:auto}
+
+/* grain */
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:100;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.2s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+
+/* progress */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--seal);z-index:90}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;align-items:center;justify-content:space-between;padding:18px var(--gut);transition:background .4s,backdrop-filter .4s,padding .4s}
+.nav.solid{background:rgba(20,18,20,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--seal);color:var(--paper);font-size:14px;font-weight:800}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.7;transition:opacity .3s}
+.nav ul a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .35s var(--ease),background .3s,color .3s;will-change:transform;white-space:nowrap}
+.btn-seal{background:var(--seal);color:var(--paper);box-shadow:0 10px 30px -10px rgba(228,70,43,.7)}
+.btn-seal:hover{background:var(--seal-deep)}
+.btn-ghost{border:1px solid var(--line);color:var(--bone)}
+.btn-ghost:hover{background:var(--bone);color:var(--ink)}
+.btn .arr{transition:transform .35s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.nav .btn{padding:10px 18px;font-size:14px}
+@media (max-width:860px){.nav ul{display:none}}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:100svh;overflow:hidden;
+  background:radial-gradient(120% 90% at 70% 40%,#332f33 0%,#272427 45%,#1a171a 100%)}
+.hero-img{position:absolute;top:0;right:0;height:100%;width:min(62vw,1000px);}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%,#000 85%,transparent 100%),linear-gradient(0deg,transparent 0%,#000 22%);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 32%,#000 85%,transparent 100%);
+  transform:scale(1.08);animation:heroIn 2.2s var(--ease) forwards;filter:contrast(1.04) saturate(.92)}
+@keyframes heroIn{to{transform:scale(1)}}
+/* scan line over photo */
+.scan{position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--patina),transparent);opacity:.55;top:0;animation:scan 5s ease-in-out infinite;box-shadow:0 0 24px 4px rgba(147,184,166,.35)}
+@keyframes scan{0%,100%{top:12%}50%{top:78%}}
+.crosshair{position:absolute;width:150px;height:150px;left:50%;top:30%;transform:translate(-36%,-10%);border:1px solid rgba(147,184,166,.55);opacity:0;animation:fade 1s 1.6s forwards}
+.crosshair::before,.crosshair::after{content:"";position:absolute;background:var(--patina)}
+.crosshair::before{left:50%;top:-14px;bottom:-14px;width:1px;opacity:.5}
+.crosshair::after{top:50%;left:-14px;right:-14px;height:1px;opacity:.5}
+.crosshair span{position:absolute;top:-24px;left:0;font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:var(--patina);white-space:nowrap}
+@keyframes fade{to{opacity:1}}
+
+.hero-content{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--gut) 48px;max-width:1440px;margin-inline:auto}
+.status{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(20,18,20,.45);backdrop-filter:blur(6px);width:max-content;margin-bottom:28px}
+.status i{width:8px;height:8px;border-radius:50%;background:#7ee0a6;box-shadow:0 0 0 0 rgba(126,224,166,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(126,224,166,0)}100%{box-shadow:0 0 0 0 rgba(126,224,166,0)}}
+.name{font-weight:800;font-size:clamp(56px,13.5vw,220px);line-height:.82;letter-spacing:-.055em;text-transform:uppercase}
+.name .line{display:block;overflow:hidden}
+.name .line span{display:inline-block;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
+.name .line:nth-child(2) span{animation-delay:.12s;font-family:var(--f-serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.03em;color:var(--seal);padding-right:.08em}
+@keyframes up{to{transform:none}}
+.hero-row{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-top:36px}
+.hero-pitch{font-size:clamp(26px,3.2vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:500;max-width:16ch}
+.hero-pitch em{font-family:var(--f-serif);font-style:italic;font-weight:400;color:var(--seal)}
+.role{margin-top:16px;color:var(--patina);min-height:1.6em}
+.role .cur{display:inline-block;width:8px;height:14px;background:var(--patina);vertical-align:-2px;margin-left:4px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-side p{color:rgba(239,232,219,.82);max-width:46ch}
+@media (min-width:861px){.hero-side{background:rgba(20,18,20,.58);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;padding:24px 24px 26px;justify-self:end;max-width:520px}}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.fade-in{opacity:0;transform:translateY(20px);animation:fin 1s .7s var(--ease) forwards}
+@keyframes fin{to{opacity:1;transform:none}}
+
+.trust{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;display:flex;align-items:center;gap:28px;overflow:hidden}
+.trust .mono{color:var(--mute);flex:none}
+.marq{display:flex;gap:46px;white-space:nowrap;animation:marq 28s linear infinite;font-weight:600;font-size:18px;letter-spacing:-.01em;color:rgba(239,232,219,.6)}
+.marq-mask{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+@media (max-width:860px){
+  .hero-img{width:100%;height:68svh}
+  .hero-img img{object-position:50% 12%;-webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 45%);mask-image:linear-gradient(0deg,transparent 0%,#000 45%)}
+  .crosshair{width:96px;height:96px;left:50%;top:22%;transform:translate(-50%,0)}
+  .hero-content{padding-top:46svh;padding-bottom:28px}
+  .hero-row{grid-template-columns:1fr;gap:16px;margin-top:22px}
+  .status{width:auto;max-width:100%;align-self:flex-start}
+  .status .mono{font-size:10px;letter-spacing:.08em}
+  .sec-head span:last-child{display:none}
+  .trust{flex-direction:column;align-items:flex-start;gap:10px;margin-top:30px}
+  .trust .marq-mask{width:100%}
+}
+
+/* ============ SECTIONS ============ */
+section{position:relative;scroll-margin-top:0}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1px solid currentColor;padding-bottom:14px;margin-bottom:clamp(36px,6vw,72px);opacity:.9}
+.h2{font-size:clamp(40px,7vw,104px);line-height:.92;letter-spacing:-.045em;font-weight:700}
+.h2 .serif{font-weight:400}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* PROOF / numbers on bone */
+.proof{background:var(--bone);color:var(--ink);padding:clamp(80px,12vw,160px) 0}
+.proof .sec-head{color:var(--ink)}
+.proof-lede{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:clamp(48px,7vw,96px)}
+.proof-lede p{font-size:clamp(18px,1.6vw,22px);max-width:44ch;color:#3a3530;align-self:end}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-dark)}
+.stat{padding:30px 22px 34px 0;border-bottom:1px solid var(--line-dark);position:relative}
+.stat + .stat{padding-left:22px;border-left:1px solid var(--line-dark)}
+.stat:nth-child(4n+1){padding-left:0;border-left:0}
+.stat .num{font-size:clamp(48px,6vw,92px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.stat .num sup{font-size:.4em;vertical-align:top;margin-left:2px;color:var(--seal)}
+.stat .lbl{margin-top:12px;font-size:15px;color:#4a443d;max-width:24ch}
+.stat .mono{color:var(--seal-deep);display:block;margin-bottom:18px;font-size:11px}
+.stat.hot{background:var(--ink);color:var(--bone);padding-left:22px!important}
+.stat.hot .lbl{color:rgba(239,232,219,.7)}
+.stat.hot .mono{color:var(--patina)}
+@media (max-width:960px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(odd){padding-left:0;border-left:0}.stat:nth-child(even){padding-left:18px;border-left:1px solid var(--line-dark)}.proof-lede{grid-template-columns:1fr}}
+@media (max-width:420px){.stat .lbl{font-size:14px}}
+
+/* MANIFESTO with redactions */
+.manifesto{background:var(--paper);color:var(--ink);padding:clamp(80px,12vw,170px) 0;border-top:1px dashed rgba(20,18,20,.25)}
+.dossier-tag{display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:40px;color:#6b645a}
+.dossier-tag b{color:var(--seal-deep);font-weight:600}
+.manifesto p.big{font-size:clamp(30px,4.6vw,68px);line-height:1.08;letter-spacing:-.03em;font-weight:500;max-width:22ch}
+.redact{position:relative;white-space:nowrap}
+.redact::after{content:"";position:absolute;left:-4px;right:-4px;top:12%;bottom:6%;background:var(--ink);transform-origin:100% 50%;transition:transform 1.1s var(--ease)}
+.redact.seal::after{background:var(--seal)}
+.redact.open::after{transform:scaleX(0)}
+.redact.seal-text{color:var(--seal)}
+.stamp{position:absolute;right:var(--gut);top:clamp(60px,10vw,140px);width:clamp(120px,16vw,210px);aspect-ratio:1;border:3px solid var(--seal);border-radius:50%;display:grid;place-items:center;color:var(--seal);transform:rotate(-14deg) scale(1.6);opacity:0;transition:transform .5s cubic-bezier(.5,1.8,.5,1),opacity .3s}
+.stamp.in{transform:rotate(-14deg) scale(1);opacity:.9}
+.stamp::before{content:"";position:absolute;inset:8px;border:1px dashed var(--seal);border-radius:50%}
+.stamp div{text-align:center;font-family:var(--f-mono);font-weight:600;font-size:clamp(9px,1vw,12px);letter-spacing:.16em;line-height:1.5}
+.stamp div strong{display:block;font-family:var(--f-display);font-size:clamp(22px,2.8vw,38px);letter-spacing:-.03em;line-height:1}
+@media (max-width:860px){.stamp{position:relative;right:auto;top:auto;margin:0 0 30px auto}}
+
+/* SERVICES / lanes */
+.lanes{background:var(--ink);padding:clamp(80px,12vw,160px) 0}
+.lane-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lane{position:relative;border:1px solid var(--line);border-radius:22px;padding:30px 28px 34px;min-height:440px;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent);transition:border-color .4s,transform .5s var(--ease)}
+.lane::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,var(--glow,rgba(228,70,43,.35)),transparent 70%);left:var(--mx,50%);top:var(--my,0%);transform:translate(-50%,-50%);opacity:0;transition:opacity .4s;pointer-events:none}
+.lane:hover::before{opacity:1}
+.lane:hover{border-color:rgba(239,232,219,.35);transform:translateY(-6px)}
+.lane .idx{color:var(--mute)}
+.lane h3{font-size:clamp(30px,2.8vw,40px);line-height:1;letter-spacing:-.035em;margin:56px 0 16px;font-weight:700}
+.lane h3 .serif{color:var(--lane-c,var(--seal))}
+.lane p{color:rgba(239,232,219,.72);font-size:16px}
+.lane ul{list-style:none;margin-top:auto;padding-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.lane li{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;padding:7px 11px;border:1px solid var(--line);border-radius:999px;color:rgba(239,232,219,.85)}
+.lane .icon{position:absolute;right:26px;top:26px;width:48px;height:48px;color:var(--lane-c,var(--seal))}
+.lane:nth-child(2){--lane-c:var(--patina);--glow:rgba(147,184,166,.3)}
+.lane:nth-child(3){--lane-c:var(--brass);--glow:rgba(201,164,106,.3)}
+@media (max-width:960px){.lane-grid{grid-template-columns:1fr}.lane{min-height:auto}.lane h3{margin-top:40px}}
+
+/* CASE FILES */
+.cases{background:var(--char);padding:clamp(80px,12vw,160px) 0}
+.case{border-top:1px solid var(--line)}
+.case:last-child{border-bottom:1px solid var(--line)}
+.case summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:110px 1.4fr 1fr 170px 40px;gap:20px;align-items:center;padding:26px 0;transition:padding .4s var(--ease),color .3s}
+.case summary::-webkit-details-marker{display:none}
+.case summary:hover{padding-left:14px;color:var(--paper)}
+.case .file{color:var(--mute)}
+.case .role-t{font-size:clamp(20px,2.1vw,30px);font-weight:600;letter-spacing:-.025em;line-height:1.1}
+.case .co{color:rgba(239,232,219,.65)}
+.case .co b{color:var(--bone);font-weight:600}
+.case .kpi{font-family:var(--f-serif);font-style:italic;font-size:clamp(24px,2.4vw,34px);color:var(--seal);text-align:right;line-height:1}
+.case .plus{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:transform .4s var(--ease),background .3s}
+.case[open] .plus{transform:rotate(45deg);background:var(--seal);border-color:var(--seal)}
+.case .body{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:0 0 32px}
+.case .body ul{grid-column:2;list-style:none;display:grid;gap:12px;max-width:78ch}
+.case .body li{padding-left:26px;position:relative;color:rgba(239,232,219,.82)}
+.case .body li::before{content:"→";position:absolute;left:0;color:var(--patina)}
+.case.now .file::after{content:" ● LIVE";color:#7ee0a6}
+@media (max-width:860px){
+  .case summary{grid-template-columns:1fr 34px;gap:6px 14px;padding:22px 0}
+  .case .file{grid-column:1;grid-row:1}
+  .case .role-t{grid-column:1;grid-row:2}
+  .case .co{grid-column:1;grid-row:3;font-size:15px}
+  .case .kpi{grid-column:1;grid-row:4;text-align:left;margin-top:6px}
+  .case .plus{grid-column:2;grid-row:1 / span 2;align-self:start}
+  .case .body{grid-template-columns:1fr}.case .body ul{grid-column:1}
+}
+
+/* VENTURES */
+.ventures{background:var(--seal);color:var(--paper);padding:clamp(80px,12vw,160px) 0;overflow:hidden}
+.ventures .sec-head{color:var(--paper)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.v-card{background:rgba(20,18,20,.92);color:var(--bone);border-radius:24px;padding:clamp(28px,3.5vw,48px);min-height:380px;display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden}
+.v-card .mono{color:var(--patina)}
+.v-card h3{font-size:clamp(36px,4.6vw,68px);letter-spacing:-.045em;line-height:.95;font-weight:700}
+.v-card p{color:rgba(239,232,219,.75);max-width:44ch}
+.v-card .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.v-card .chips span{font-family:var(--f-mono);font-size:11px;padding:6px 10px;border-radius:6px;background:rgba(239,232,219,.08);letter-spacing:.06em}
+.v-card .ring{position:absolute;right:-90px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(239,232,219,.12);animation:spin 40s linear infinite}
+.v-card .ring::before{content:"";position:absolute;inset:30px;border-radius:50%;border:1px dashed rgba(239,232,219,.12)}
+.v-card .ring::after{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;border-radius:50%;background:var(--seal)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.big-word{font-size:clamp(80px,20vw,320px);font-weight:800;letter-spacing:-.06em;line-height:.8;white-space:nowrap;margin-top:clamp(40px,6vw,80px);color:rgba(20,18,20,.18);will-change:transform}
+@media (max-width:860px){.v-grid{grid-template-columns:1fr}.v-card{min-height:auto}}
+
+/* CREDENTIALS — seals */
+.creds{background:var(--bone);color:var(--ink);padding:clamp(80px,12vw,160px) 0}
+.creds .sec-head{color:var(--ink)}
+.seal-row{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(10px,2vw,28px);margin-bottom:clamp(50px,7vw,90px)}
+.seal-b{aspect-ratio:1;position:relative;display:grid;place-items:center;text-align:center}
+.seal-b svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 30s linear infinite}
+.seal-b:nth-child(even) svg{animation-direction:reverse}
+.seal-b .core{width:62%;aspect-ratio:1;border-radius:50%;background:var(--ink);color:var(--bone);display:grid;place-items:center;font-weight:800;font-size:clamp(14px,2vw,28px);letter-spacing:-.03em;line-height:1;transition:background .3s,transform .4s var(--ease)}
+.seal-b:hover .core{background:var(--seal);transform:scale(1.06)}
+.seal-b text{font-family:var(--f-mono);font-size:8.4px;letter-spacing:2.6px;fill:var(--ink);text-transform:uppercase}
+@media (max-width:760px){.seal-row{grid-template-columns:repeat(6,1fr)}.seal-b{grid-column:span 2}.seal-b:nth-child(4){grid-column:2 / span 2}}
+.cert-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cert{border:1px solid var(--line-dark);border-radius:18px;padding:26px;background:var(--paper);display:flex;flex-direction:column;gap:10px}
+.cert .mono{color:var(--seal-deep)}
+.cert h4{font-size:24px;letter-spacing:-.025em;line-height:1.1}
+.cert p{color:#5a534a;font-size:15px}
+@media (max-width:860px){.cert-list{grid-template-columns:1fr}}
+
+/* STACK */
+.stack{background:var(--ink);padding:clamp(70px,10vw,130px) 0;overflow:hidden}
+.stack-row{display:flex;gap:16px;white-space:nowrap;width:max-content;animation:marq 40s linear infinite}
+.stack-row.rev{animation-direction:reverse;margin-top:16px}
+.stack-row span{font-size:clamp(26px,4vw,54px);font-weight:600;letter-spacing:-.03em;padding:10px 28px;border:1px solid var(--line);border-radius:999px}
+.stack-row span:nth-child(3n){font-family:var(--f-serif);font-style:italic;font-weight:400;color:var(--patina)}
+.stack-row span:nth-child(5n){background:var(--seal);border-color:var(--seal);color:var(--paper)}
+
+/* FINAL CTA */
+.final{background:radial-gradient(80% 80% at 50% 120%,rgba(228,70,43,.4),transparent 60%),var(--char);padding:clamp(100px,14vw,200px) 0 40px;text-align:center}
+.final .h2{font-size:clamp(46px,9vw,150px);max-width:12ch;margin:22px auto 0}
+.final .h2 .serif{color:var(--seal)}
+.final p.sub{max-width:52ch;margin:28px auto 0;color:rgba(239,232,219,.75);font-size:18px}
+.final .cta-row{justify-content:center;margin-top:36px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:clamp(60px,8vw,110px) 0 0;text-align:left}
+.contact-grid a{background:var(--char);padding:26px;display:flex;flex-direction:column;gap:8px;transition:background .3s}
+.contact-grid a:hover{background:#2a262a}
+.contact-grid a .mono{color:var(--mute)}
+.contact-grid a span:last-child{font-size:clamp(16px,1.5vw,20px);font-weight:600;word-break:break-word}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:40px;margin-top:60px;border-top:1px solid var(--line);color:var(--mute)}
+
+/* mobile sticky CTA */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:85;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(20,18,20,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);transform:translateY(140%);transition:transform .5s var(--ease)}
+.dock.show{transform:none}
+.dock .btn{flex:1;justify-content:center;padding:13px 10px;font-size:14px}
+@media (max-width:860px){.dock{display:flex}body{padding-bottom:0}footer{padding-bottom:84px}}
+
+/* cursor */
+.cursor{position:fixed;top:0;left:0;width:10px;height:10px;border-radius:50%;background:var(--seal);pointer-events:none;z-index:200;transform:translate(-50%,-50%);transition:width .3s,height .3s,background .3s;mix-blend-mode:normal}
+.cursor.big{width:64px;height:64px;background:rgba(228,70,43,.18);border:1px solid var(--seal)}
+@media (hover:none),(max-width:860px){.cursor{display:none}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor"></div>
+
+<nav class="nav" id="nav">
+  <a href="#top" class="logo"><b>GK</b><span>Giridhar K.</span></a>
+  <ul>
+    <li><a href="#proof">Proof</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#cases">Case files</a></li>
+    <li><a href="#ventures">Ventures</a></li>
+    <li><a href="#creds">Credentials</a></li>
+  </ul>
+  <a href="#contact" class="btn btn-seal magnetic">Let's talk <span class="arr">→</span></a>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero-img" aria-hidden="true">
+    <img src="assets/giridhar.webp" alt="" fetchpriority="high">
+    <div class="scan"></div>
+    <div class="crosshair"><span>ID VERIFIED · TRUST 99.9%</span></div>
+  </div>
+  <div class="hero-content">
+    <div class="status fade-in"><i></i><span class="mono">Open to leadership roles &amp; advisory · Chennai / Remote</span></div>
+    <h1 class="name" aria-label="Giridhar Kannabiran">
+      <span class="line"><span>Giridhar</span></span>
+      <span class="line"><span>Kannabiran</span></span>
+    </h1>
+    <div class="hero-row">
+      <div class="fade-in">
+        <p class="hero-pitch">I turn security chaos into <em>certified calm.</em></p>
+        <p class="role mono"><span id="typer">Head of IT, Security &amp; Compliance</span><span class="cur"></span></p>
+      </div>
+      <div class="hero-side fade-in">
+        <p>ISO/IEC 27001 in <strong>three months</strong> with zero critical findings. Teams scaled <strong>5 → 50+</strong>. <strong>$10M+</strong> budgets run leaner. Now building Blackfyre.tech and governing responsible AI.</p>
+        <div class="cta-row">
+          <a href="#contact" class="btn btn-seal magnetic">Book a 20-min call <span class="arr">→</span></a>
+          <a href="assets/Giridhar_Kannabiran_Security_IT_Lead.pdf" class="btn btn-ghost magnetic" download>Résumé (PDF) ↓</a>
+        </div>
+      </div>
+    </div>
+    <div class="trust fade-in">
+      <span class="mono">Trusted inside</span>
+      <div class="marq-mask"><div class="marq">
+        <span>Infrascale</span><span>Freshworks</span><span>Chargebee</span><span>Zuora</span><span>Amazon Lab126</span><span>Innova Solutions</span><span>Movate</span><span>Madras Advisory</span>
+        <span>Infrascale</span><span>Freshworks</span><span>Chargebee</span><span>Zuora</span><span>Amazon Lab126</span><span>Innova Solutions</span><span>Movate</span><span>Madras Advisory</span>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PROOF ================= -->
+<section class="proof" id="proof">
+  <div class="wrap">
+    <div class="sec-head mono"><span>01 / Evidence</span><span>Audited outcomes, not adjectives</span></div>
+    <div class="proof-lede">
+      <h2 class="h2 reveal">Numbers an auditor <span class="serif">would sign.</span></h2>
+      <p class="reveal">A decade across SaaS and enterprise — from 7,000-device fleets to boardroom budgets. Every figure below is from a real programme he owned end to end.</p>
+    </div>
+    <div class="stats">
+      <div class="stat hot reveal"><span class="mono">ISO/IEC 27001:2022</span><div class="num"><span data-count="3">0</span><sup>mo</sup></div><p class="lbl">ISMS rebuilt to certification — zero critical findings</p></div>
+      <div class="stat reveal"><span class="mono">Team build</span><div class="num"><span data-count="10">0</span><sup>×</sup></div><p class="lbl">IT &amp; security team grown 5 → 50+ in four months</p></div>
+      <div class="stat reveal"><span class="mono">Budget owned</span><div class="num">$<span data-count="10">0</span><sup>M+</sup></div><p class="lbl">Annual IT budget, renegotiated for leverage</p></div>
+      <div class="stat reveal"><span class="mono">Infra spend</span><div class="num">−<span data-count="25">0</span><sup>%</sup></div><p class="lbl">Cloud &amp; infra cost cut while uptime rose to 99.9%</p></div>
+      <div class="stat reveal"><span class="mono">Incidents</span><div class="num">−<span data-count="35">0</span><sup>%</sup></div><p class="lbl">Security incidents reduced via a multi-geo governance framework</p></div>
+      <div class="stat reveal"><span class="mono">Fleet migration</span><div class="num"><span data-count="7000">0</span><sup>+</sup></div><p class="lbl">MacBooks moved to Jamf in 3 months, zero critical incidents</p></div>
+      <div class="stat reveal"><span class="mono">SaaS spend</span><div class="num">−<span data-count="80">0</span><sup>%</sup></div><p class="lbl">IT subscription budget through consolidation &amp; licence optimisation</p></div>
+      <div class="stat hot reveal"><span class="mono">Remediation</span><div class="num"><span data-count="95">0</span><sup>%</sup></div><p class="lbl">Identified vulnerabilities closed within SLA across AWS, Azure, GCP</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MANIFESTO ================= -->
+<section class="manifesto">
+  <div class="wrap" style="position:relative">
+    <div class="stamp" id="stamp"><div>Audit status<strong>PASSED</strong>0 critical</div></div>
+    <div class="dossier-tag mono"><span>File: <b>GK-2026</b></span><span>Clearance: <b>Board-level</b></span><span>Status: <b>Declassified</b></span></div>
+    <p class="big">Most companies treat security as a <span class="redact">cost centre</span>. I treat it as the reason <span class="redact seal">customers say yes</span> — the quiet proof behind every <span class="redact">enterprise deal</span>, every <span class="redact">clean audit</span>, every <span class="redact seal">sleep-filled night</span>.</p>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="lanes" id="services">
+  <div class="wrap">
+    <div class="sec-head mono"><span>02 / What he solves</span><span>Pick your problem</span></div>
+    <h2 class="h2 reveal" style="margin-bottom:clamp(40px,6vw,80px);max-width:14ch">Three problems. <span class="serif">One accountable owner.</span></h2>
+    <div class="lane-grid">
+      <article class="lane reveal">
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4 8 10v12c0 10 7 18 16 22 9-4 16-12 16-22V10L24 4Z"/><path d="m17 24 5 5 9-10"/></svg>
+        <span class="mono idx">Lane A</span>
+        <h3>Get certified, <span class="serif">fast.</span></h3>
+        <p>ISMS built or rebuilt, audit-ready controls, and a programme your engineers won't hate. ISO 27001 in a quarter, SOC 2 and GDPR alongside.</p>
+        <ul><li>ISO/IEC 27001</li><li>SOC 2</li><li>GDPR</li><li>NIS2</li><li>DORA</li><li>Lead Auditor</li></ul>
+      </article>
+      <article class="lane reveal">
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="24" rx="3"/><path d="M16 40h16M24 34v6"/><circle cx="24" cy="22" r="5"/></svg>
+        <span class="mono idx">Lane B</span>
+        <h3>Run IT that <span class="serif">scales.</span></h3>
+        <p>Identity, devices and SaaS that onboard 50 people a month without drama — and cost less every quarter.</p>
+        <ul><li>Okta</li><li>Jamf MDM</li><li>Google Workspace</li><li>macOS</li><li>SAP SuccessFactors</li><li>Zero trust</li></ul>
+      </article>
+      <article class="lane reveal">
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="6"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M10 10l6 6M32 32l6 6M38 10l-6 6M16 32l-6 6"/></svg>
+        <span class="mono idx">Lane C</span>
+        <h3>Govern AI, <span class="serif">responsibly.</span></h3>
+        <p>Ship AI use cases with data governance, auditability and guardrails baked in — so legal says yes before launch, not after.</p>
+        <ul><li>Responsible AI</li><li>Data governance</li><li>Agentic AI review</li><li>AWS · Azure · GCP</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CASE FILES ================= -->
+<section class="cases" id="cases">
+  <div class="wrap">
+    <div class="sec-head mono"><span>03 / Case files</span><span>Tap a file to open</span></div>
+    <h2 class="h2 reveal" style="margin-bottom:clamp(40px,6vw,72px)">A decade, <span class="serif">on the record.</span></h2>
+
+    <details class="case now reveal" open>
+      <summary><span class="mono file">File 01</span><span class="role-t">Head of Digital Innovation &amp; Technology</span><span class="co"><b>Madras Advisory</b> · May 2026 – Now</span><span class="kpi">Responsible AI</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Established the responsible AI and data governance practice for secure, auditable client AI deployments.</li><li>Advises leadership and clients on implementing AI use cases with appropriate governance.</li></ul></div>
+    </details>
+    <details class="case now reveal">
+      <summary><span class="mono file">File 02</span><span class="role-t">Founder</span><span class="co"><b>Blackfyre.tech</b> · Aug 2024 – Now</span><span class="kpi">5 frameworks</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Founded a compliance software product for AWS, Azure and GCP with workflows for ISO 27001, SOC 2, GDPR, NIS2 and DORA.</li><li>Designed a self-hosted edition for banks and financial institutions; directs product architecture and review of agentic AI development.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 03</span><span class="role-t">Head of IT, Security &amp; Compliance</span><span class="co"><b>Infrascale</b> · Mar – Jul 2024</span><span class="kpi">ISO in 3 mo</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Rebuilt the ISMS and delivered ISO/IEC 27001:2022 certification in three months with zero critical findings; led ISO 27001, SOC 2 and GDPR for a global SaaS platform.</li><li>Grew the GCC IT &amp; security team from 5 to 50+ in four months, with hiring and onboarding processes.</li><li>Owned a $10M+ annual IT budget; renegotiated vendor and cloud contracts, cutting infra costs 25% while lifting uptime to 99.9%.</li><li>Designed a cross-geo cybersecurity governance framework that reduced incidents by 35%.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 04</span><span class="role-t">Manager / Principal Engineer — Infra &amp; Security</span><span class="co"><b>ACS (Innova Solutions)</b> · 2023 – 2024</span><span class="kpi">−30% exposure</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Introduced a vulnerability management framework for enterprise programmes, reducing cyber threat exposure by 30%.</li><li>Designed risk-based zero-trust security models and improved asset lifecycle and vendor management, saving 15% annually on technology contracts.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 05</span><span class="role-t">Lead — Infrastructure &amp; Security Platforms</span><span class="co"><b>ACS (Innova Solutions)</b> · 2022 – 2023</span><span class="kpi">95% in SLA</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Established ISO 27001 and SOC 2-aligned frameworks; passed compliance audits with zero critical findings.</li><li>Designed secure AWS, Azure and GCP infrastructure; remediated 95% of identified vulnerabilities within SLA.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 06</span><span class="role-t">Senior IT Security Specialist</span><span class="co"><b>Chargebee</b> · 2021 – 2022</span><span class="kpi">−80% SaaS spend</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Operated Okta, Jamf, Google Workspace and SAP SuccessFactors, halving user provisioning time.</li><li>Developed and enforced IT security policies supporting ISO 27001 and SOC 2.</li><li>Cut the IT subscription budget by 80% through vendor consolidation, licence optimisation and SaaS rationalisation.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 07</span><span class="role-t">Senior Manager — Technology Specialist</span><span class="co"><b>Zuora</b> · 2021</span><span class="kpi">+18% efficiency</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Improved IT operational efficiency by 18% through infrastructure automation and consolidation.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 08</span><span class="role-t">Senior Systems Engineer</span><span class="co"><b>Freshworks</b> · 2019 – 2021</span><span class="kpi">7,000+ Macs</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Migrated 7,000+ MacBooks from FileWave to Jamf MDM in three months with zero critical incidents.</li><li>Delivered a single-touch remote macOS upgrade for 500+ employees, closing 200+ security vulnerabilities.</li><li>Managed hybrid cloud and on-prem security infrastructure for 1,000+ users at 99.9% uptime.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 09</span><span class="role-t">Senior Engineer — Cloud &amp; Infrastructure</span><span class="co"><b>Movate (CSS Corp)</b> · 2018 – 2019</span><span class="kpi">Cloud security</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Implemented cloud security and compliance solutions for SaaS clients and assessed threats to reduce security risk.</li></ul></div>
+    </details>
+    <details class="case reveal">
+      <summary><span class="mono file">File 10</span><span class="role-t">Data Technician — Alexa India Launch</span><span class="co"><b>Amazon Lab126</b> · 2016</span><span class="kpi">3 cities</span><span class="plus">+</span></summary>
+      <div class="body"><ul><li>Coordinated voice-data operations across Chennai, Bengaluru and Pune, supporting transcription, annotation and ML-training pipelines.</li></ul></div>
+    </details>
+  </div>
+</section>
+
+<!-- ================= VENTURES ================= -->
+<section class="ventures" id="ventures">
+  <div class="wrap">
+    <div class="sec-head mono"><span>04 / Building now</span><span>Operator → Founder</span></div>
+    <div class="v-grid">
+      <article class="v-card reveal">
+        <span class="mono">Founder · Since 2024</span>
+        <h3>Blackfyre<span class="serif" style="color:var(--seal)">.tech</span></h3>
+        <p>Compliance software for AWS, Azure and GCP — turning ISO 27001, SOC 2, GDPR, NIS2 and DORA into workflows. A self-hosted edition built for banks and financial institutions.</p>
+        <div class="chips"><span>ISO 27001</span><span>SOC 2</span><span>GDPR</span><span>NIS2</span><span>DORA</span><span>Agentic AI</span></div>
+        <div class="ring"></div>
+      </article>
+      <article class="v-card reveal">
+        <span class="mono">Head of Digital Innovation · 2026</span>
+        <h3>Madras <span class="serif" style="color:var(--patina)">Advisory</span></h3>
+        <p>Built the responsible-AI and data-governance practice — helping leaders deploy AI that's secure, auditable and defensible in front of regulators.</p>
+        <div class="chips"><span>Responsible AI</span><span>Data governance</span><span>Board advisory</span></div>
+        <div class="ring"></div>
+      </article>
+    </div>
+  </div>
+  <div class="big-word" id="bigword">Secure · Certify · Scale · Secure · Certify · Scale</div>
+</section>
+
+<!-- ================= CREDENTIALS ================= -->
+<section class="creds" id="creds">
+  <div class="wrap">
+    <div class="sec-head mono"><span>05 / Credentials</span><span>Frameworks delivered</span></div>
+    <h2 class="h2 reveal" style="margin-bottom:clamp(40px,6vw,80px);max-width:15ch">Five frameworks. <span class="serif">Fluent in all.</span></h2>
+    <div class="seal-row" id="seals"></div>
+    <div class="cert-list">
+      <div class="cert reveal"><span class="mono">Certification</span><h4>ISO/IEC 27001 Lead Auditor (ISMS)</h4><p>Audits from the auditor's side of the table — which is why his audits come back clean.</p></div>
+      <div class="cert reveal"><span class="mono">Certification</span><h4>Jamf 100 — Apple Device Management</h4><p>The foundation behind a 7,000-Mac migration with zero critical incidents.</p></div>
+      <div class="cert reveal"><span class="mono">Education</span><h4>B.Tech, Information Technology</h4><p>Anna University, Chennai · 2009 – 2013</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STACK ================= -->
+<section class="stack" aria-label="Tools and platforms">
+  <div class="stack-row">
+    <span>Okta</span><span>AWS</span><span>Zero Trust</span><span>Jamf</span><span>ISMS</span><span>Google Workspace</span><span>Azure</span><span>Vuln. management</span><span>GCP</span><span>macOS</span>
+    <span>Okta</span><span>AWS</span><span>Zero Trust</span><span>Jamf</span><span>ISMS</span><span>Google Workspace</span><span>Azure</span><span>Vuln. management</span><span>GCP</span><span>macOS</span>
+  </div>
+  <div class="stack-row rev">
+    <span>SOC 2</span><span>Vendor mgmt</span><span>GDPR</span><span>SaaS licensing</span><span>DORA</span><span>Budget ownership</span><span>Responsible AI</span><span>NIS2</span><span>SAP SuccessFactors</span><span>Audits</span>
+    <span>SOC 2</span><span>Vendor mgmt</span><span>GDPR</span><span>SaaS licensing</span><span>DORA</span><span>Budget ownership</span><span>Responsible AI</span><span>NIS2</span><span>SAP SuccessFactors</span><span>Audits</span>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final" id="contact">
+  <div class="wrap">
+    <span class="mono" style="color:var(--patina)">06 / Next step</span>
+    <h2 class="h2 reveal">Your next audit. <span class="serif">Zero critical findings.</span></h2>
+    <p class="sub reveal">Hiring a Head of IT or Security? Need ISO 27001 before a big deal closes? Rolling out AI and want governance that holds? Start with a 20-minute conversation — no slides, just your situation.</p>
+    <div class="cta-row reveal">
+      <a href="mailto:giridhar.mkb@gmail.com?subject=Let%27s%20talk%20%E2%80%94%20via%20your%20portfolio" class="btn btn-seal magnetic">Email Giridhar <span class="arr">→</span></a>
+      <a href="https://www.linkedin.com/in/giridhar-kannabiran-203283b3" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Connect on LinkedIn ↗</a>
+    </div>
+    <div class="contact-grid reveal">
+      <a href="mailto:giridhar.mkb@gmail.com"><span class="mono">Email</span><span>giridhar.mkb@gmail.com</span></a>
+      <a href="tel:+919791040122"><span class="mono">Phone</span><span>+91 97910 40122</span></a>
+      <a href="assets/Giridhar_Kannabiran_Security_IT_Lead.pdf" download><span class="mono">Résumé</span><span>Download PDF ↓</span></a>
+    </div>
+    <footer class="mono"><span>© 2026 Giridhar Kannabiran</span><span>Chennai, India · IST (UTC+5:30)</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+</section>
+
+<div class="dock" id="dock">
+  <a href="mailto:giridhar.mkb@gmail.com" class="btn btn-seal">Email</a>
+  <a href="tel:+919791040122" class="btn btn-ghost">Call</a>
+  <a href="assets/Giridhar_Kannabiran_Security_IT_Lead.pdf" class="btn btn-ghost" download>Résumé</a>
+</div>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Typewriter roles
+  const roles = ["Head of IT, Security & Compliance","ISO/IEC 27001 Lead Auditor","Founder, Blackfyre.tech","Responsible-AI Advisor","Zero-trust architect"];
+  const el = document.getElementById('typer');
+  if (!reduce) {
+    let r = 0, i = roles[0].length, del = true;
+    const tick = () => {
+      const w = roles[r];
+      if (del) { i--; el.textContent = w.slice(0, i); if (i === 0) { del = false; r = (r + 1) % roles.length; } setTimeout(tick, 28); }
+      else { const n = roles[r]; i++; el.textContent = n.slice(0, i); if (i === n.length) { del = true; setTimeout(tick, 2200); } else setTimeout(tick, 55); }
+    };
+    setTimeout(tick, 2600);
+  }
+
+  // Seals
+  const seals = [["ISO","ISO/IEC 27001 · INFORMATION SECURITY · "],["SOC 2","SERVICE ORGANIZATION CONTROLS · TRUST · "],["GDPR","EU DATA PROTECTION · PRIVACY BY DESIGN · "],["NIS2","EU NETWORK & INFO SECURITY · "],["DORA","DIGITAL OPERATIONAL RESILIENCE · "]];
+  const host = document.getElementById('seals');
+  seals.forEach(([k, t], n) => {
+    const id = 'c' + n;
+    host.insertAdjacentHTML('beforeend', `<div class="seal-b reveal"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="${id}" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text><textPath href="#${id}">${(t + t).slice(0, 62)}</textPath></text></svg><div class="core">${k}</div></div>`);
+  });
+
+  // Reveal + counters + redactions
+  const count = (node) => {
+    const target = +node.dataset.count, dur = 1600, t0 = performance.now();
+    const fmt = (v) => target >= 1000 ? Math.round(v).toLocaleString('en-IN') : Math.round(v);
+    const step = (t) => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 4); node.textContent = fmt(target * e); if (p < 1) requestAnimationFrame(step); };
+    reduce ? node.textContent = fmt(target) : requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const t = e.target;
+      t.classList.add('in');
+      t.querySelectorAll?.('[data-count]').forEach(count);
+      io.unobserve(t);
+    });
+  }, { threshold: .18 });
+  document.querySelectorAll('.reveal').forEach((n, i) => { n.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(n); });
+
+  const red = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const spans = e.target.querySelectorAll('.redact');
+      spans.forEach((s, i) => setTimeout(() => s.classList.add('open'), 350 + i * 420));
+      setTimeout(() => document.getElementById('stamp').classList.add('in'), 350 + spans.length * 420);
+      red.unobserve(e.target);
+    });
+  }, { threshold: .45 });
+  red.observe(document.querySelector('.manifesto .big'));
+
+  // Scroll: progress, nav, dock, big word
+  const prog = document.getElementById('progress'), nav = document.getElementById('nav'), dock = document.getElementById('dock'), big = document.getElementById('bigword');
+  const onScroll = () => {
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    prog.style.transform = `scaleX(${h ? y / h : 0})`;
+    nav.classList.toggle('solid', y > 40);
+    dock.classList.toggle('show', y > innerHeight * .7);
+    if (big && !reduce) { const r = big.getBoundingClientRect(); big.style.transform = `translateX(${(r.top - innerHeight) * .35}px)`; }
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Pointer niceties (desktop)
+  if (matchMedia('(hover:hover)').matches && !reduce) {
+    const c = document.getElementById('cursor');
+    let x = 0, y = 0, cx = 0, cy = 0;
+    addEventListener('mousemove', (e) => { x = e.clientX; y = e.clientY; });
+    (function loop() { cx += (x - cx) * .2; cy += (y - cy) * .2; c.style.left = cx + 'px'; c.style.top = cy + 'px'; requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,summary,.seal-b').forEach((n) => { n.addEventListener('mouseenter', () => c.classList.add('big')); n.addEventListener('mouseleave', () => c.classList.remove('big')); });
+
+    document.querySelectorAll('.magnetic').forEach((b) => {
+      b.addEventListener('mousemove', (e) => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .25}px,${(e.clientY - r.top - r.height / 2) * .35}px)`; });
+      b.addEventListener('mouseleave', () => b.style.transform = '');
+    });
+    document.querySelectorAll('.lane').forEach((l) => l.addEventListener('mousemove', (e) => { const r = l.getBoundingClientRect(); l.style.setProperty('--mx', e.clientX - r.left + 'px'); l.style.setProperty('--my', e.clientY - r.top + 'px'); }));
+
+    // subtle hero parallax
+    const img = document.querySelector('.hero-img');
+    addEventListener('mousemove', (e) => { if (scrollY > innerHeight) return; img.style.translate = `${(e.clientX / innerWidth - .5) * -14}px ${(e.clientY / innerHeight - .5) * -10}px`; });
+  }
+})();
+</script>
+</body>
+</html>
